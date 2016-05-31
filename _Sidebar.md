@@ -1,1 +1,9 @@
-dsfsd
+- [ansible-playbook](#ansible-playbook)
+  - [shell模块](#shell%E6%A8%A1%E5%9D%97-1)
+  - [使用sudo执行命令](#%E4%BD%BF%E7%94%A8sudo%E6%89%A7%E8%A1%8C%E5%91%BD%E4%BB%A4)
+  - [apt模块](#apt%E6%A8%A1%E5%9D%97)
+  - [file模块](#file%E6%A8%A1%E5%9D%97-1)
+  - [重启apache服务](#%E9%87%8D%E5%90%AFapache%E6%9C%8D%E5%8A%A1)
+  - [templates 模板](#templates-%E6%A8%A1%E6%9D%BF)
+  - [nginx实例](#nginx%E5%AE%9E%E4%BE%8B)
+  - [yaml语法](#yaml%E8%AF%AD%E6%B3%95)
